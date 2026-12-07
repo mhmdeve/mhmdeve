@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  🌟 25 years old | 🎯 Custom ROM Developer | 📱 Android App Developer | 🛠️ Kernel & Embedded Systems Engineer  
+  🌟 27 years old | 🎯 Custom ROM Developer | 📱 Android App Developer | 🛠️ Kernel & Embedded Systems Engineer  
 </p>
 
 <p align="center">
